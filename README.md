@@ -1,7 +1,7 @@
 <h1 align="center">HurricaneNS</h1>
 <p align="center">
-  <strong>Easy-to-use xray TUI manager </strong><i>(panel)</i><br>
-  Advanced traffic routing, subscriptions <i>(user management; v2ray-compatible)</i>, 
+  <strong>TUI manager </strong><i>(panel)</i><br>
+  Advanced traffic routing, subscriptions <i>(user management; v2ray-compatible)</i>, and many other
 </p>
 
 # Features
